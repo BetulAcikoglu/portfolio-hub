@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html class="light" lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>Yeni Proje Gönder | Portfolio Hub</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec5b13",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221610",
+            },
+            fontFamily: {
+              display: ["Public Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen"
+  >
+    <div class="relative flex flex-col w-full min-h-screen overflow-x-hidden">
+      <!-- Top Navigation Bar -->
+      <header
+        class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4 sticky top-0 z-50"
+      >
+        <a href="./index.html" class="flex items-center gap-3">
+          <div class="bg-primary p-2 rounded-lg text-white">
+            <span class="material-symbols-outlined text-2xl">browse_gallery</span>
+          </div>
+          <h2 class="text-xl font-bold tracking-tight">PORTFOLIO HUB</h2>
+        </a>
+
+        <div class="flex items-center gap-4">
+          <a
+            href="./projects.html"
+            class="hidden md:inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
+          >
+            <span class="material-symbols-outlined text-[20px]">dashboard</span>
+            Projeler
+          </a>
+
+          <button
+            class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+            type="button"
+            aria-label="Bildirimler"
+          >
+            <span class="material-symbols-outlined text-slate-600 dark:text-slate-300"
+              >notifications</span
+            >
+          </button>
+
+          <div
+            class="h-9 w-9 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20"
+            title="Profil"
+          >
+            <span class="material-symbols-outlined text-primary text-[22px]"
+              >account_circle</span
+            >
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 flex justify-center py-10 px-4 md:px-0">
+        <div class="max-w-3xl w-full space-y-8">
+          <!-- Header Section -->
+          <div class="space-y-2">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-slate-50">
+              Yeni Proje Gönder
+            </h1>
+            <p class="text-slate-500 dark:text-slate-400">
+              Projenizi topluluğumuzla paylaşmak için detayları doldurun. Adımları takip ederek ilerleyin.
+            </p>
+          </div>
+
+          <!-- Progress Indicator -->
+          <div
+            class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"
+          >
+            <div class="flex justify-between items-center mb-4">
+              <span class="text-sm font-semibold text-primary">Adım 1: Temel Bilgiler</span>
+              <span class="text-xs font-medium text-slate-400">%25 Tamamlandı</span>
+            </div>
+            <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+              <div class="bg-primary h-2 rounded-full w-1/4 transition-all duration-500"></div>
+            </div>
+          </div>
+
+          <!-- Form Section -->
+          <form id="projectForm" class="space-y-8">
+            <!-- Project Basics -->
+            <section
+              class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-6"
+            >
+              <div class="flex items-center gap-2 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <span class="material-symbols-outlined text-primary">info</span>
+                <h3 class="text-lg font-bold">Proje Detayları</h3>
+              </div>
+
+              <div class="grid grid-cols-1 gap-6">
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                    >Proje Başlığı</label
+                  >
+                  <input
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all"
+                    placeholder="Örn: E-ticaret Tasarımı"
+                    type="text"
+                  />
+                </div>
+
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                    >Proje Açıklaması</label
+                  >
+                  <textarea
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all"
+                    placeholder="Projenizin amacını ve sürecini kısaca açıklayın..."
+                    rows="4"
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Team & Tech Stack -->
+            <section
+              class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-6"
+            >
+              <div class="flex items-center gap-2 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <span class="material-symbols-outlined text-primary">groups</span>
+                <h3 class="text-lg font-bold">Ekip ve Teknoloji</h3>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                    >Ekip Üyeleri</label
+                  >
+                  <div class="relative">
+                    <input
+                      class="w-full pl-4 pr-10 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all"
+                      placeholder="Kullanıcı adı ekleyin"
+                      type="text"
+                    />
+                    <span class="material-symbols-outlined absolute right-3 top-3 text-slate-400"
+                      >add_circle</span
+                    >
+                  </div>
+
+                  <div class="flex flex-wrap gap-2 mt-2">
+                    <span
+                      class="inline-flex items-center gap-1 px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-full text-xs font-medium border border-slate-200 dark:border-slate-700"
+                    >
+                      @ahmet_yilmaz
+                      <span class="material-symbols-outlined text-sm cursor-pointer">close</span>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                    >Teknoloji Yığını</label
+                  >
+                  <div class="relative">
+                    <select
+                      class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all appearance-none"
+                    >
+                      <option>Seçiniz...</option>
+                      <option>React</option>
+                      <option>Tailwind CSS</option>
+                      <option>Node.js</option>
+                      <option>Figma</option>
+                    </select>
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-3 text-slate-400 pointer-events-none"
+                      >expand_more</span
+                    >
+                  </div>
+
+                  <div class="flex flex-wrap gap-2 mt-2">
+                    <span
+                      class="inline-flex items-center gap-1 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold border border-primary/20"
+                    >
+                      React
+                      <span class="material-symbols-outlined text-sm cursor-pointer">close</span>
+                    </span>
+                    <span
+                      class="inline-flex items-center gap-1 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold border border-primary/20"
+                    >
+                      Tailwind
+                      <span class="material-symbols-outlined text-sm cursor-pointer">close</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Image Upload -->
+            <section
+              class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-6"
+            >
+              <div class="flex items-center gap-2 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <span class="material-symbols-outlined text-primary">image</span>
+                <h3 class="text-lg font-bold">Medya ve Görseller</h3>
+              </div>
+
+              <label
+                class="border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl p-10 flex flex-col items-center justify-center bg-slate-50/50 dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all cursor-pointer group"
+              >
+                <div
+                  class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform"
+                >
+                  <span class="material-symbols-outlined text-3xl">cloud_upload</span>
+                </div>
+                <p class="text-sm font-semibold mb-1">Kapak Fotoğrafı Yükle</p>
+                <p class="text-xs text-slate-400">PNG, JPG veya WEBP (Max. 5MB)</p>
+                <input class="hidden" type="file" />
+              </label>
+
+              <!-- Image Preview (Mockup) -->
+              <div class="grid grid-cols-3 gap-4">
+                <div class="aspect-video bg-slate-100 dark:bg-slate-800 rounded-lg relative overflow-hidden">
+                  <img
+                    class="w-full h-full object-cover opacity-90"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyB1Rf99iuYk1sDmxTskzZxk-3GMtgbGZwz14SmC75mqsPn3WCV7QvRApc2IKw4KQEsy47MU41PH0CuZZUbiT_-ezEjMTeCb1vy0JbAKO2TcRTPe0UnEIj7ZD5NVSQyBkhXpu6OsTlAauJ3Bd3dNG9ISHqrutOUC_eJAL8Jcj1bOBtxa3b1HvylKbfMRbjoUPrqf6TX9cvcKlz-V9cq6OnAVCu4N41R2gjyQVXfuiFjK7mx8KRvZeRiJ75Dndzuuo1QzbRaS6XE7I"
+                    alt="Proje görseli"
+                  />
+                  <button
+                    class="absolute top-2 right-2 bg-red-500 text-white p-1 rounded-full shadow-lg"
+                    type="button"
+                    aria-label="Görseli sil"
+                  >
+                    <span class="material-symbols-outlined text-xs">delete</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <!-- Actions -->
+            <div class="flex items-center justify-between pt-4">
+              <button
+                id="draftBtn"
+                class="px-8 py-3 rounded-xl border border-slate-200 dark:border-slate-700 font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+                type="button"
+              >
+                Taslak Olarak Kaydet
+              </button>
+
+              <button
+                id="saveBtn"
+                class="px-10 py-3 rounded-xl bg-primary text-white font-bold hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all transform hover:-translate-y-0.5"
+                type="submit"
+              >
+                Kaydet
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!-- Simple Footer -->
+      <footer class="py-8 px-6 border-t border-slate-200 dark:border-slate-800 mt-12">
+        <div
+          class="max-w-3xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-sm"
+        >
+          <p>© 2024 Portfolyo Merkezi. Tüm hakları saklıdır.</p>
+          <div class="flex gap-6">
+            <a class="hover:text-primary" href="#">Yardım</a>
+            <a class="hover:text-primary" href="#">Kullanım Koşulları</a>
+            <a class="hover:text-primary" href="#">Topluluk İlkeleri</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ✅ Script en altta: DOM yüklendikten sonra çalışır -->
+    <script>
+      const form = document.getElementById("projectForm");
+      const saveBtn = document.getElementById("saveBtn");
+      const draftBtn = document.getElementById("draftBtn");
+
+      // Kaydet (submit) -> sayfa yenilenmesin, sadece alert çıksın
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Kaydedildi ✅");
+      });
+
+      // Taslak kaydet
+      draftBtn.addEventListener("click", () => {
+        alert("Taslak kaydedildi 📝");
+      });
+    </script>
+  </body>
+</html>
